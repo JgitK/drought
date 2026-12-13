@@ -7,5 +7,4 @@ This analysis investigates global precipitation data via publicly accessible dat
 
 ![dag3](https://github.com/JgitK/drought/assets/92968320/f78566bf-606d-4696-af8c-ca4bcc4dcd9b)
 
-This project was done in tandem with Pat Schloss and his Youtube channel, "Riffomonas."
 
